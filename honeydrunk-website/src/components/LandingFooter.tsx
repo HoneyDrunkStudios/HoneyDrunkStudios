@@ -11,6 +11,7 @@ import { resetIntro } from '@/lib/introPreference';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { motion } from 'framer-motion';
 import { colors } from '@/lib/tokens';
+import { HIVE_URL } from '@/lib/hive';
 import SnakeModal from './SnakeModal';
 import GalleryModal from './GalleryModal';
 
@@ -125,6 +126,7 @@ export default function LandingFooter() {
                 { label: 'Sectors', href: '/sectors' },
                 { label: 'Nodes', href: '/nodes' },
                 { label: 'Modules', href: '/modules' },
+                { label: 'Hive', href: HIVE_URL },
               ].map((link) => (
                 <li key={link.href}>
                   <Link

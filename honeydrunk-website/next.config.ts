@@ -12,6 +12,11 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: __dirname,
   },
+  // Temporary, so taking the Hive down leaves no redirect in a browser. Keep the
+  // address equal to HIVE_URL in src/lib/hive.ts: this file cannot import it.
+  async redirects() {
+    return [{ source: "/hive", destination: "https://hive.honeydrunkstudios.com/hive", permanent: false }];
+  },
   async headers() {
     return [
       {
