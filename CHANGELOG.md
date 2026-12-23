@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Link to the Hive, where Ambrose the bee lives, from the header and footer, and send `/hive` to its own address. Tighten the header spacing below the `xl` width so the seven links clear the logo.
+
 - Show HoneyDrunk Documentation under its new name and repository URL. Keep existing signal associations on the stable catalog ID.
 
 - Replace the newsletter placeholder with a working studio-update link. Reconcile the website’s own catalog and relationship claims with its bundled-data implementation and Cloudflare hosting.

@@ -8,6 +8,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { colors } from '@/lib/tokens';
+import { HIVE_URL } from '@/lib/hive';
 import { completeIntro } from '@/lib/introPreference';
 import { useIsMobile } from '@/lib/hooks/useIsMobile';
 
@@ -22,6 +23,7 @@ export default function Header() {
     { href: '/services', label: 'SERVICES' },
     { href: '/modules', label: 'MODULES' },
     { href: '/about', label: 'ABOUT' },
+    { href: HIVE_URL, label: 'HIVE', highlight: true },
   ];
 
   return (
@@ -65,12 +67,12 @@ export default function Header() {
           </Link>
 
           {/* Desktop Navigation - Only on large screens */}
-          <nav className="hidden lg:flex gap-4 lg:gap-6 text-sm font-mono font-bold uppercase tracking-wider">
+          <nav className="hidden lg:flex gap-2 xl:gap-6 text-sm font-mono font-bold uppercase tracking-wider">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="nav-link glitch-hover transition-all duration-200 px-3 lg:px-4 py-2 border hover:shadow-[0_0_15px_rgba(255,42,109,0.6)] relative"
+                className="nav-link glitch-hover transition-all duration-200 px-3 xl:px-4 py-2 border hover:shadow-[0_0_15px_rgba(255,42,109,0.6)] relative"
                 data-text={link.label}
                 style={{
                   color: link.highlight ? colors.aurumGold : colors.electricBlue,
